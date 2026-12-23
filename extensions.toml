@@ -599,6 +599,11 @@ submodule = "extensions/bloc"
 version = "0.1.1"
 path = "extensions/zed"
 
+[blood-analyzer]
+submodule = "extensions/blood-analyzer"
+path = "zed"
+version = "0.1.0"
+
 [blueberry-banana-theme]
 submodule = "extensions/blueberry-banana-theme"
 version = "0.1.0"
