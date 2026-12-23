@@ -582,6 +582,10 @@
 	path = extensions/bloc
 	url = https://github.com/felangel/bloc.git
 
+[submodule "extensions/blood-analyzer"]
+	path = extensions/blood-analyzer
+	url = https://github.com/sharifhsn/blood-analyzer.git
+
 [submodule "extensions/blueberry-banana-theme"]
 	path = extensions/blueberry-banana-theme
 	url = https://github.com/srijonp4/blueberry-banana-zed.git
